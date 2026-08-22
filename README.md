@@ -5,9 +5,9 @@ Estudiante de Ingeniería de Computación y Sistemas (7mo ciclo) con un enfoque 
 ---
 
 ### 🚀 Sobre mí
-*   **Enfoque:** Automatización de procesos (n8n), Inteligencia Artificial (ML) aplicada a negocios, y Cloud DevOps (AWS).
+*   **Enfoque:** Automatización de procesos, Inteligencia Artificial (ML) aplicada a negocios, y Cloud DevOps (AWS).
 *   **Experiencia:** Prácticas en consultoría financiera, soporte técnico y sector retail, siempre buscando automatizar lo manual.
-*   **Intereses:** Implementación de flujos de trabajo eficientes, análisis de datos con Power BI y desarrollo de microservicios.
+*   **Intereses:** Implementación de flujos de trabajo eficientes, análisis de datos y desarrollo web.
 
 ---
 
