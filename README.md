@@ -32,7 +32,7 @@ Haz clic en el nombre para ver el código, la arquitectura y las instrucciones d
 
 ### 🛠 Tech Stack
 
-- **Cloud y DevOps:** AWS (EC2, ECS Fargate, Lambda, S3, RDS, SQS, API Gateway, WAF), Terraform, Docker, GitHub Actions, Ansible, Git.
+- **Cloud y DevOps:** AWS (EC2, ECS Fargate, Lambda, S3, RDS, SQS, API Gateway, WAF), Terraform, Checkov, Docker, GitHub Actions, Ansible, Git.
 - **Observabilidad:** Grafana, Prometheus, Loki.
 - **Programación:** Java (Spring Boot), Python (FastAPI), JavaScript (Node.js), C#, SQL (PostgreSQL, MySQL), HTML/CSS.
 - **Automatización e IA:** n8n, Machine Learning (básico).
