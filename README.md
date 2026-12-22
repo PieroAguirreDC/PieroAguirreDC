@@ -4,7 +4,8 @@ Estudiante de Ingeniería de Computación y Sistemas (7mo ciclo) enfocado en **C
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2)](https://www.linkedin.com/in/piero-aguirre-del-castillo-644952322/)
 [![Email](https://img.shields.io/badge/Email-Escribir-EA4335)](mailto:pierogaguirredc@gmail.com)
-[![Cel](https://img.shields.io/badge/Email-Escribir-EA4335)](mailto:990516804)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Escribir-25D366)](https://wa.me/51990516804)
+
 ---
 
 ### 📂 Proyectos
@@ -44,6 +45,7 @@ Haz clic en el nombre para ver el código, la arquitectura y las instrucciones d
 
 - **LinkedIn:** [Piero Aguirre Del Castillo](https://www.linkedin.com/in/piero-aguirre-del-castillo-644952322/)
 - **Email:** [pierogaguirredc@gmail.com](mailto:pierogaguirredc@gmail.com)
+- **Celular / WhatsApp:** [+51 990 516 804](https://wa.me/51990516804)
 - **Ubicación:** Trujillo, Perú
 
 *Siempre estoy buscando aprender y aplicar nuevas tecnologías. ¿Tienes un proyecto o reto en mente? ¡Conversemos!*
