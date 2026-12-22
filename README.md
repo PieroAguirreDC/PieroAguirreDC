@@ -14,7 +14,8 @@ Haz clic en el nombre para ver el código, la arquitectura y las instrucciones d
 
 | Proyecto | Qué hace | Tecnologías |
 | :--- | :--- | :--- |
-| **[Champion's Gym](https://github.com/PieroAguirreDC/champions-gym)** | Sistema web de suscripciones, pagos con Mercado Pago y aforo en tiempo real para un gimnasio con dos sedes. Proyecto en equipo: me encargué de la API base, las suscripciones, los pagos, ECS Fargate, el pipeline de despliegue y las pruebas de carga. | Java, Spring Boot, AWS, Terraform, GitHub Actions, k6 |
+| **[Domina Leguis](https://github.com/PieroAguirreDC/Domina-Leguis)** | Secretaria virtual con IA para un bufete de abogados. Un chat multiagente orienta al cliente con leyes peruanas (RAG), deriva el caso a la rama correcta, agenda la cita y la cobra. En el portal de la abogada, cinco Deep Agents preparan la ficha del caso, redactan borradores en Word y hacen el seguimiento, siempre con su aprobación. Todo se traza y evalúa con LangSmith. [Demo](https://domina-leguis.vercel.app) | Python, FastAPI, LangGraph, Deep Agents, LangSmith, Claude, Next.js, Supabase (pgvector), Mercado Pago |
+| **[Champion&#39;s Gym](https://github.com/PieroAguirreDC/champions-gym)** | Sistema web de suscripciones, pagos con Mercado Pago y aforo en tiempo real para un gimnasio con dos sedes. Proyecto en equipo: me encargué de la API base, las suscripciones, los pagos, ECS Fargate, el pipeline de despliegue y las pruebas de carga. | Java, Spring Boot, AWS, Terraform, GitHub Actions, k6 |
 | **[Procesador de imágenes serverless](https://github.com/PieroAguirreDC/Procesador-de-imagenes-serverless-en-AWS)** | Genera miniaturas circulares a partir de las imágenes que sube el usuario, con entornos DEV, QA y PROD aislados. La infraestructura está definida como código para Docker en local y para AWS. | Terraform, Docker, Node.js, AWS Lambda, S3, SQS |
 | **[Observabilidad como código](https://github.com/PieroAguirreDC/Observabilidad-como-codigo)** | Centraliza métricas, logs y alertas de una aplicación en contenedores. Se levanta con un solo comando, con el dashboard y la alerta ya configurados. | Grafana, Prometheus, Loki, Docker Compose |
 | **[Demo Agrotech](https://github.com/PieroAguirreDC/Demo-Agrotech)** | Dashboard para un fundo de arándano: recomienda qué lotes regar con dos modelos Random Forest y sigue cada viaje de fruta desde la cosecha. Usa datos simulados. | Python, FastAPI, Machine Learning, PostgreSQL |
@@ -34,8 +35,8 @@ Haz clic en el nombre para ver el código, la arquitectura y las instrucciones d
 
 - **Cloud y DevOps:** AWS (EC2, ECS Fargate, Lambda, S3, RDS, SQS, API Gateway, WAF), Terraform, Checkov, Docker, GitHub Actions, Ansible, Git.
 - **Observabilidad:** Grafana, Prometheus, Loki.
-- **Programación:** Java (Spring Boot), Python (FastAPI), JavaScript (Node.js), C#, SQL (PostgreSQL, MySQL), HTML/CSS.
-- **Automatización e IA:** n8n, Machine Learning (básico).
+- **Programación:** Java (Spring Boot), Python (FastAPI), JavaScript y TypeScript (Node.js, Next.js), C#, SQL (PostgreSQL, MySQL), HTML/CSS.
+- **Automatización e IA:** LangChain (LCEL), LangGraph, Deep Agents, LangSmith, RAG con pgvector, n8n, Machine Learning (básico).
 - **Datos:** Power BI (avanzado), Power Query, DAX, Excel (avanzado).
 - **Gestión:** SCRUM (Master/Developer), XP, Bizagi Modeler.
 
